@@ -129,4 +129,4 @@ button.addEventListener("click", function () {
 });
 
 //Feature: Edit product
-
+//project uploaded successfully to GitHub
