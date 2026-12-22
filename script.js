@@ -128,5 +128,5 @@ button.addEventListener("click", function () {
     
 });
 
-
+//Feature: Edit product
 
